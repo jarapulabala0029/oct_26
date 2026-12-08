@@ -1,0 +1,39 @@
+# Repeating things with loops.
+
+# A for loop over a range of numbers.
+print("Counting to 5:")
+for number in range(1, 6):
+    print(number)
+
+# A multiplication table.
+print()
+print("Times table for 7:")
+for i in range(1, 11):
+    print(f"7 x {i:2} = {7 * i:3}")
+
+# A while loop runs until its condition becomes false.
+print()
+total = 0
+n = 1
+while total < 50:
+    total += n
+    n += 1
+print(f"Adding 1, 2, 3, ... reaches {total} after {n - 1} numbers.")
+
+# Loops can skip or stop early.
+print()
+for number in range(1, 20):
+    if number % 2 == 0:
+        continue  # skip even numbers
+    if number > 11:
+        break  # stop completely
+    print(number, "is odd")
+
+
+# Name = jahn
+# age = 18
+print(f"my name is {__name__} and i am age")
+
+# a = 10
+# b = 5
+# print(a > 5 and b < 10)
